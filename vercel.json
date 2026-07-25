@@ -1,0 +1,14 @@
+{
+  "builds": [
+    { "src": "index.php", "use": "vercel-php@0.7.3" },
+    { "src": "shop.php", "use": "vercel-php@0.7.3" },
+    { "src": "product.php", "use": "vercel-php@0.7.3" },
+    { "src": "cart.php", "use": "vercel-php@0.7.3" },
+    { "src": "checkout.php", "use": "vercel-php@0.7.3" },
+    { "src": "place-order.php", "use": "vercel-php@0.7.3" },
+    { "src": "order-success.php", "use": "vercel-php@0.7.3" },
+    { "src": "login.php", "use": "vercel-php@0.7.3" },
+    { "src": "register.php", "use": "vercel-php@0.7.3" },
+    { "src": "logout.php", "use": "vercel-php@0.7.3" }
+  ]
+}
